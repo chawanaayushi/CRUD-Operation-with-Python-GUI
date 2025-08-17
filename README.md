@@ -17,4 +17,4 @@ A simple CRUD (Create, Read, Update, Delete) application built with Python (Tkin
 
 
 ## OUTPUT
-
+<img width="1920" height="438" alt="Image" src="https://github.com/user-attachments/assets/411b9558-dc06-4088-8dd9-b1e881d9d8ae" />
